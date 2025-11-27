@@ -1,0 +1,43 @@
+.education-section {
+  padding: 30px;
+  background-color: #ffffff;
+}
+
+.section-title {
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #1f2933;
+  padding-bottom: 5px;
+}
+
+.education-card {
+  margin-bottom: 20px;
+  padding: 15px;
+  border-left: 4px solid #1f2933;
+  background-color: #f8fafc;
+}
+
+.school {
+  font-size: 16px;
+  font-weight: bold;
+  color: #111827;
+}
+
+.degree {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.year {
+  font-size: 13px;
+  color: #6b7280;
+  font-style: italic;
+}
+
+.description {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #374151;
+}

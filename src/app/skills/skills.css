@@ -1,0 +1,70 @@
+.skills-section,
+.technical-skills {
+  padding: 30px;
+  background-color: white;
+}
+
+.section-title {
+  border-left: 5px solid #1f2933;
+  padding-left: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.skills-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.skills-list li {
+  background-color: #f8fafc;
+  border-left: 4px solid #1f2933;
+  padding: 10px;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.technical-skills {
+  border-top: 1px solid #e5e7eb;
+}
+
+.tech-categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.tech-category {
+  background-color: #f8fafc;
+  border-left: 4px solid #1f2933;
+  padding: 15px;
+}
+
+.category-title {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.tech-items {
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.skills-list li,
+.tech-category {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skills-list li:hover,
+.tech-category:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+}
